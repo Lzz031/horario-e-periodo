@@ -1,0 +1,39 @@
+/* Geral */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+    transition: background-color 0.5s;
+}
+
+/* Conteúdo */
+.content {
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos */
+h1, h2, h3 {
+    margin: 0;
+    font-size: 2em;
+}
+
+/* Estilos para cada período do dia */
+.morning {
+    background-color: #FFFAF0; /* Claro - Manhã */
+}
+
+.afternoon {
+    background-color: #FFD700; /* Amarelo - Tarde */
+}
+
+.evening {
+    background-color: #2F4F4F; /* Escuro - Noite */
+    color: white;
+}

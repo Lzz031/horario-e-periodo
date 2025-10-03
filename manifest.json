@@ -1,0 +1,21 @@
+{
+  "name": "Horário e Período do Dia",
+  "short_name": "Horário",
+  "description": "App que mostra a hora e o período do dia (Manhã, Tarde, Noite) com cores de fundo dinâmicas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
